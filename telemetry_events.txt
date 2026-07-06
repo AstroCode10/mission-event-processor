@@ -1,0 +1,29 @@
+1717000010|EVT-0001|IMU|INFO|Gyro calibration nominal
+1717000045|EVT-0002|POWER|WARNING|Battery at 42 percent
+1717000032|EVT-0003|NAV|INFO|Waypoint 3 reached
+1717000090|EVT-0004|THERMAL|WARNING|Internal temp 58C rising
+1717000078|EVT-0005|COMMS|INFO|Uplink signal strength -78dBm
+1717000045|EVT-0002|POWER|WARNING|Battery at 42 percent
+1717000110|EVT-0006|HAZARD|CRITICAL|Obstacle detected 2m ahead
+1717000125|EVT-0007|NAV|INFO|Replanning route around obstacle
+1717000140|EVT-0008|IMU|WARNING|Accelerometer noise above threshold
+1717000155|EVT-0009|POWER|CRITICAL|Battery at 15 percent
+1717000110|EVT-0006|HAZARD|CRITICAL|Obstacle detected 2m ahead
+1717000170|EVT-0010|THERMAL|CRITICAL|Internal temp 71C - throttling compute
+1717000185|EVT-0011|COMMS|WARNING|Uplink dropout 4 seconds
+1717000200|EVT-0012|NAV|INFO|Waypoint 4 reached
+1717000060|EVT-0013|IMU|INFO|Gyro calibration nominal
+1717000215|EVT-0014|HAZARD|WARNING|Dust devil detected 15m northeast
+1717000230|EVT-0015|POWER|INFO|Solar panel output nominal
+1717000245|EVT-0016|COMMS|CRITICAL|Communication blackout window entered
+1717000155|EVT-0009|POWER|CRITICAL|Battery at 15 percent
+1717000260|EVT-0017|THERMAL|INFO|Internal temp 45C - nominal
+1717000275|EVT-0018|NAV|WARNING|Path deviation 1.2m from planned route
+1717000290|EVT-0019|IMU|CRITICAL|IMU sensor fault - switching to backup
+1717000305|EVT-0020|HAZARD|INFO|Terrain scan complete, no new hazards
+1717000320|EVT-0021|POWER|WARNING|Battery at 38 percent - recharging
+1717000335|EVT-0022|COMMS|INFO|Communication blackout window ended
+1717000290|EVT-0019|IMU|CRITICAL|IMU sensor fault - switching to backup
+1717000350|EVT-0023|NAV|INFO|Waypoint 5 reached
+1717000365|EVT-0024|THERMAL|WARNING|Internal temp 60C rising
+1717000380|EVT-0025|HAZARD|CRITICAL|Steep slope detected - 34 degrees
